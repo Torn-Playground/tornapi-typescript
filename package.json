@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@scalar/openapi-types": "^0.9.10",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "prettier": "^3.10.2",
     "typeconv": "^2.3.1",
     "typescript": "^6.0.3"
